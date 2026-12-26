@@ -1,0 +1,15 @@
+== p0
+trace 219 tokens (92 prompt), selections/token 384
+distinct experts in prompt: 4392  in decode: 2901
+cap/class 1100: misses per decoded token: LRU 16.0  Belady 7.5  CRF8 16.5  CRF16 17.5  CRF32 23.0  CRF64 29.5  CRF128 34.4  CRF1e+09 39.7
+cap/class 1263: misses per decoded token: LRU 11.1  Belady 5.9  CRF8 11.2  CRF16 12.5  CRF32 16.3  CRF64 20.6  CRF128 24.1  CRF1e+09 27.0
+== p1
+trace 227 tokens (100 prompt), selections/token 384
+distinct experts in prompt: 4474  in decode: 4224
+cap/class 1100: misses per decoded token: LRU 57.7  Belady 24.3  CRF8 55.9  CRF16 57.8  CRF32 74.6  CRF64 90.6  CRF128 101.5  CRF1e+09 110.0
+cap/class 1263: misses per decoded token: LRU 48.0  Belady 18.5  CRF8 45.1  CRF16 44.1  CRF32 53.0  CRF64 63.8  CRF128 71.9  CRF1e+09 79.2
+== p2
+trace 223 tokens (96 prompt), selections/token 384
+distinct experts in prompt: 4323  in decode: 3016
+cap/class 1100: misses per decoded token: LRU 17.0  Belady 7.2  CRF8 15.9  CRF16 16.2  CRF32 21.2  CRF64 27.1  CRF128 31.0  CRF1e+09 35.6
+cap/class 1263: misses per decoded token: LRU 11.5  Belady 5.3  CRF8 11.7  CRF16 12.1  CRF32 14.1  CRF64 17.2  CRF128 19.7  CRF1e+09 22.2

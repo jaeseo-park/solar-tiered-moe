@@ -1,0 +1,56 @@
+﻿file 62.26 GB, 3.0 s per test, unbuffered overlapped I/O (IOCP)
+mode      block   QD       MB/s       IOPS    lat(us)
+seq         4KB    1      223.6      54586       18.3
+seq         4KB    4      489.8     119582       33.4
+seq         4KB   32      495.6     120997      264.4
+seq         4KB  128      495.1     120872     1058.5
+seq        64KB    1     1987.1      30321       32.9
+seq        64KB    8     4335.0      66146      120.9
+seq        64KB   32     6734.8     102765      311.2
+seq         1MB    1     4153.7       3961      252.4
+seq         1MB    4     6365.7       6071      658.6
+seq         1MB    8     6641.6       6334     1262.3
+seq         1MB   16     6663.7       6355     2514.2
+seq         2MB    1     4455.0       2124      470.7
+seq         2MB    4     6593.2       3144     1271.4
+seq         2MB    8     6661.5       3176     2515.4
+seq         2MB   16     6643.8       3168     5035.9
+seq         4MB    1     4850.5       1156      864.7
+seq         4MB    2     6527.8       1556     1284.4
+seq         4MB    4     6663.5       1589     2514.7
+seq         4MB    8     6667.3       1590     5019.0
+seq         4MB   16     6653.4       1586    10027.8
+seq        16MB    1     5365.3        320     3126.9
+seq        16MB    2     6648.6        396     5038.8
+seq        16MB    4     6635.7        396    10065.4
+seq        16MB    8     6224.5        371    21129.4
+rand        4KB    1       66.3      16189       61.7
+rand        4KB    4      279.6      68258       58.6
+rand        4KB   32      567.0     138427      231.1
+rand        4KB  128      565.9     138171      926.0
+rand       64KB    1      608.2       9280      107.7
+rand       64KB    8     3361.9      51299      155.9
+rand       64KB   32     5342.4      81518      392.4
+rand        1MB    1     3633.6       3465      288.5
+rand        1MB    4     6465.5       6166      648.5
+rand        1MB    8     6659.7       6351     1258.8
+rand        1MB   16     6650.2       6342     2519.0
+rand        2MB    1     4070.9       1941      515.1
+rand        2MB    4     6595.3       3145     1271.1
+rand        2MB    8     6676.7       3184     2509.8
+rand        2MB   16     6677.1       3184     5009.8
+rand        4MB    1     4604.5       1098      910.8
+rand        4MB    2     5621.3       1340     1491.1
+rand        4MB    4     3283.6        783     5096.8
+rand        4MB    8     3279.6        782    10178.5
+rand        4MB   16     3268.6        779    20310.0
+rand       16MB    1     4193.9        250     4000.2
+rand       16MB    2     6654.7        397     5032.5
+rand       16MB    4     6663.7        397    10018.8
+rand       16MB    8     4719.7        281    27876.8
+
+mmap page-fault reads (random 2.8 MiB regions = one expert matrix, 1 byte per 4 KB page touched):
+  threads  1:   1021.9 MB/s
+  threads  4:   2207.5 MB/s
+  threads  8:   3613.2 MB/s
+  threads 16:   5716.2 MB/s

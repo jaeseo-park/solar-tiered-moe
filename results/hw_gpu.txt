@@ -1,0 +1,2 @@
+name, memory.total [MiB], memory.used [MiB], pcie.link.gen.max, pcie.link.width.max, clocks.max.sm [MHz], clocks.max.memory [MHz]
+NVIDIA GeForce RTX 4060 Ti, 8188 MiB, 770 MiB, 4, 8, 3105 MHz, 9001 MHz

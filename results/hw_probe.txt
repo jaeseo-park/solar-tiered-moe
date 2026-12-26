@@ -1,0 +1,16 @@
+CPU: 13th Gen Intel(R) Core(TM) i5-13400F
+SIMD: SSE4.2=1 AVX=1 AVX2=1 FMA=1 F16C=1 BMI2=1 AVX-VNNI=1 AVX512F=0 SHA=1 hybrid=1
+Topology: 10 cores (6 P-cores, 4 E-cores), 16 logical processors
+  P-core first LPs: 0 2 4 6 8 10
+  E-core LPs: 12 13 14 15
+RAM: total 31.82 GiB, available 25.34 GiB
+
+threads                    read  write(NT)  copy(r+w)   (GB/s, 2 GiB buffers, best of 3)
+P x1                      29.93      44.71      35.66
+P x2                      40.16      43.49      41.17
+P x4                      41.84      42.09      39.24
+P x6                      40.24      40.72      39.05
+6P+4E (10 thr)            41.75      40.78      40.49
+P all HT (12 thr)         39.07      40.36      39.30
+all LPs (16 thr)          42.17      40.77      41.74
+theoretical DDR4-3200 dual channel: 51.20 GB/s
